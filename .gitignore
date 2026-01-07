@@ -7,6 +7,7 @@
 *.dll
 *.so
 *.dylib
+papertrail
 
 # Test binary, built with `go test -c`
 *.test
